@@ -64,7 +64,7 @@ st.subheader("1. Bảng điểm sinh viên")
 st.dataframe(
     df.rename(columns={
         "Ho_ten": "Họ tên",
-        "Chuyen_can": "Chuyên cần",
+        " Chuyen_can": "Chuyên cần",
         "Giua_ky": "Giữa kỳ",
         "Cuoi_ky": "Cuối kỳ",
         "Tong_ket": "Tổng kết",
@@ -135,4 +135,4 @@ plt.close(fig)
 st.divider()
 
 # 10. THÔNG TIN NGƯỜI TẠO
-st.caption("Người thực hiện: Nguyễn Văn A | MSSV: 123456789")
+st.caption("Người thực hiện:Tran Thi Ngoc Tran | MSSV: 082308002845")
