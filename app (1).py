@@ -30,7 +30,7 @@ data = {
 }
 
 df = pd.DataFrame(data)
-
+st.write("CÁC CỘT HIỆN CÓ:", df.columns.tolist())
 # 3. TÍNH ĐIỂM TỔNG KẾT
 df["Tong_ket"] = (
     0.2 * df[" Chuyen_can"]
@@ -106,7 +106,7 @@ ten_sv = st.selectbox(
 sv = df[df["Ho_ten"] == ten_sv].iloc[0]
 
 st.write("Họ tên:", sv["Ho_ten"])
-st.write("Điểm chuyên cần:", sv["Chuyen_can"])
+st.write("Điểm chuyên cần:", sv[" Chuyen_can"])
 st.write("Điểm giữa kỳ:", sv["Giua_ky"])
 st.write("Điểm cuối kỳ:", sv["Cuoi_ky"])
 st.write("Điểm tổng kết:", sv["Tong_ket"])
